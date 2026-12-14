@@ -1,0 +1,10 @@
+{
+  "name": "flowcore",
+  "private": true,
+  "description": "FlowCore — the shared base under RailFlow, StairFlow, TrackFlow and RadiiFlow. Tests use Node's built-in runner; no dependencies.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs && cd server && go test ./..."
+  },
+  "engines": { "node": ">=18" }
+}
