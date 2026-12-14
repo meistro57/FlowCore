@@ -12,10 +12,10 @@ Every change adds a line under **[Unreleased]** (Added / Changed / Fixed). At re
 - The base layer, pulled out of RailFlow 1.6.0 (where StairFlow's copies were identical or close):
   - `web/js/util.js` — feet-inch formatting and parsing, money, ids, escaping, path helpers.
   - `web/js/ui/dialogs.js` and `web/js/ui/forms.js`.
-  - `web/js/ui/glyphs.js` — one UI glyph set, the union of RailFlow's, StairFlow's and TrackFlow's (35 icons, no conflicts).
+  - `web/js/ui/glyphs.js` — one UI glyph set, the union of RailFlow's and StairFlow's icons (35, no conflicts; a few spares came from TrackFlow's set and are unused for now).
   - `server/flowserve.py` — the static dev server, configured by each app's short `serve.py`.
   - `server/flowserver` — the Go shop server as a package, with tests for the API, the served-files guard and bad ids.
 - `sync.sh` to copy FlowCore into an app, with a manifest so a hand edit in the app is caught by its tests.
 
-### Fixed
-- TrackFlow's server logged as `[stairflow]` (a copy-paste leftover). Each app now names itself.
+### Changed
+- Each app now names itself in the server log (passed in by the app's `serve.py`), so copies can't log under another app's name.

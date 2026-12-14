@@ -1,19 +1,21 @@
 # FlowCore
 
-The shared base under the Flow apps — **RailFlow**, **StairFlow**, **TrackFlow** and the coming **RadiiFlow**. Fix it once here, sync it into every app.
+The shared base under the Flow estimators — **RailFlow**, **StairFlow** and the coming **RadiiFlow**. Fix it once here, sync it into every app.
+
+TrackFlow (the slot-car track planner) is deliberately **not** on FlowCore; it stays standalone.
 
 ## What's in it
 
 | Part | Path | Used by |
 |---|---|---|
-| Feet-inch formatting and parsing (`ftIn`, `inch`, `parseLen`), money, ids, escaping, path helpers | `web/js/util.js` | all |
-| Dialog, toast, confirm, export box | `web/js/ui/dialogs.js` | all |
+| Feet-inch formatting and parsing (`ftIn`, `inch`, `parseLen`), money, ids, escaping, path helpers | `web/js/util.js` | every app |
+| Dialog, toast, confirm, export box | `web/js/ui/dialogs.js` | every app |
 | Form kit with `data-bind` paths | `web/js/ui/forms.js` | estimators |
-| The 24×24 UI glyph set (union of every app's icons) | `web/js/ui/glyphs.js` | all |
-| Static dev server (no Go needed) | `server/flowserve.py` | all |
+| The 24×24 UI glyph set (union of every app's icons) | `web/js/ui/glyphs.js` | every app |
+| Static dev server (no Go needed) | `server/flowserve.py` | every app |
 | Shop server: shared bids + library over the LAN, plain JSON files | `server/flowserver/` (Go) | estimators |
 
-Lengths are **inches** in this layer. TrackFlow keeps its own millimetre/metric wrapper on top.
+Lengths are **inches** in this layer.
 
 Coming next, the **estimating layer** for RailFlow, StairFlow and RadiiFlow: rates, parts and sections libraries, shop-data import, settings and branding, proposal, 3D viewer.
 
@@ -51,7 +53,7 @@ importing the synced copy as part of the app's own module — `import "github.co
 
 ## Ports
 
-RailFlow 8090 · StairFlow 8091 · TrackFlow 8093 · RadiiFlow 8092
+RailFlow 8090 · StairFlow 8091 · RadiiFlow 8092 (TrackFlow, standalone, uses 8093)
 
 ## Rules
 

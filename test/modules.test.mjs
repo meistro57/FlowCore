@@ -13,7 +13,7 @@ test('util exports the helpers the apps use', () => {
 
 test('esc escapes HTML', () => assert.equal(util.esc(`<a href="x">'&'</a>`), '&lt;a href=&quot;x&quot;&gt;&#39;&amp;&#39;&lt;/a&gt;'));
 
-test('glyph set holds every icon RailFlow, StairFlow and TrackFlow draw', () => {
+test('glyph set holds every icon RailFlow and StairFlow draw', () => {
   for (const k of ['dup', 'down', 'x', 'save', 'stairs', 'gate', 'flag', 'mirror', 'cart'])
     assert.ok(glyphs.GLYPHS.includes(k), k);
   assert.match(glyphs.icon('dup'), /^<svg class="i"/);
