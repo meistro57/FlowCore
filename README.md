@@ -1,8 +1,14 @@
+<p align="center">
+  <img src="docs/flowcore-banner.svg" alt="FlowCore — Shared tools for steel fabrication estimators" width="100%">
+</p>
+
 # FlowCore
 
-The shared base under the Flow estimators — **RailFlow**, **StairFlow** and the coming **RadiiFlow**. Fix it once here, sync it into every app.
+FlowCore is the shared foundation for [RailFlow](https://github.com/meistro57/RailFlow) and [StairFlow](https://github.com/meistro57/StairFlow), with RadiiFlow planned next. It gives the estimators a common way to handle feet and inches, build forms and share bids and parts libraries across a shop network.
 
-TrackFlow (the slot-car track planner) is deliberately **not** on FlowCore; it stays standalone.
+**Fix it once, sync it into each estimator.** A change to fractional rounding, for example, lives in one place. Each app ships with its own copy and can run independently.
+
+[TrackFlow](https://github.com/meistro57/TrackFlow), the slot-car track planner, stays standalone.
 
 ## What's in it
 
