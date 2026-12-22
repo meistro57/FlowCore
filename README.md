@@ -10,7 +10,7 @@ FlowCore is the shared foundation for [RailFlow](https://github.com/meistro57/Ra
 
 **Fix it once, sync it into each estimator.** A change to fractional rounding, for example, lives in one place. Each app ships with its own copy and can run independently.
 
-[TrackFlow](https://github.com/meistro57/TrackFlow), the slot-car track planner, stays standalone.
+[TrackFlow](https://github.com/meistro57/TrackFlow), the slot-car track planner, and [PlanFlow](https://github.com/meistro57/PlanFlow), the structural plan intelligence workspace, stay standalone.
 
 ## What's in it
 
