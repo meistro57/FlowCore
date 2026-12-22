@@ -4,7 +4,9 @@
 
 # FlowCore
 
-FlowCore is the shared foundation for [RailFlow](https://github.com/meistro57/RailFlow) and [StairFlow](https://github.com/meistro57/StairFlow), with RadiiFlow planned next. It gives the estimators a common way to handle feet and inches, build forms and share bids and parts libraries across a shop network.
+**[Explore the Flow product family →](https://meistro57.github.io/FlowCore/)** · [Showcase maintenance](docs/SHOWCASE.md)
+
+FlowCore is the shared foundation for [RailFlow](https://github.com/meistro57/RailFlow) and [StairFlow](https://github.com/meistro57/StairFlow), also shared by [RadiiFlow](https://github.com/meistro57/RadiiFlow). It gives the estimators a common way to handle feet and inches, build forms and share bids and parts libraries across a shop network.
 
 **Fix it once, sync it into each estimator.** A change to fractional rounding, for example, lives in one place. Each app ships with its own copy and can run independently.
 

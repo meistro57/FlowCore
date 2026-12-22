@@ -6,6 +6,9 @@ Every change adds a line under **[Unreleased]** (Added / Changed / Fixed). At re
 
 ## [Unreleased]
 
+### Added
+- Standalone Flow product-family showcase in `docs/`, with product browsing, browser-demo and repository links, and an animated engineering illustration. The shared library and sync paths are unchanged.
+
 ## [0.1.0] — 2026-12-14
 
 ### Added

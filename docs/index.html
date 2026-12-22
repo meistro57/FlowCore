@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Explore the Flow family of independent tools for steel fabrication, estimating, drawing management, scan coordination and track planning.">
+  <title>FlowCore — The Flow product family</title>
+  <link rel="stylesheet" href="showcase.css">
+  <script src="showcase.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#products">Skip to products</a>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="FlowCore home"><span class="brand-mark" aria-hidden="true"></span><span><b>Flow</b>Core</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#products">Products</a>
+        <a href="#foundation">Foundation</a>
+        <a class="nav-source" href="https://github.com/meistro57/FlowCore">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero container" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="indicator"></span> THE FLOW PRODUCT FAMILY</p>
+        <h1 id="headline">Built for the<br> <em>real world.</em></h1>
+        <p class="hero-sub">From the first measurement to the shop floor. Independent, practical tools created by a steel detailer and fabricator — designed to make the work flow.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#products">Explore the products <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#foundation">Meet FlowCore</a>
+        </div>
+        <div class="hero-stats"><div><strong>7</strong><span>Products</span></div><div><strong>5</strong><span>Browser demos</span></div><div><strong>1</strong><span>Shared foundation</span></div></div>
+      </div>
+      <div class="hero-visual" aria-label="Animated concept illustration of a structural steel assembly being scanned">
+        <canvas id="assembly" aria-hidden="true"></canvas>
+        <div class="hero-overlay"><span>DESIGN / ESTIMATE / BUILD</span><button class="motion" hidden type="button" id="motion" aria-pressed="false" aria-label="Pause animation">Pause <span aria-hidden="true">Ⅱ</span></button></div>
+        <div class="visual-footer"><span>FLOWCORE <b>PRODUCT ECOSYSTEM</b></span><span class="orange">◉ &nbsp; STEEL / DATA / GEOMETRY</span></div>
+      </div>
+    </section>
+
+    <section class="container catalogue" id="products" aria-labelledby="product-heading">
+      <div class="section-head">
+        <div><p class="eyebrow">PRODUCT CATALOGUE</p><h2 id="product-heading">Find your Flow.</h2></div>
+        <p>Explore the independent apps. Open a browser demo where available, or head straight to the source and setup instructions.</p>
+      </div>
+      <div class="toolbar" aria-label="Filter products" hidden>
+        <div class="filters" role="group" aria-label="Product categories">
+          <button type="button" data-filter="all" aria-pressed="true">All products</button>
+          <button type="button" data-filter="management" aria-pressed="false">Management</button>
+          <button type="button" data-filter="estimating" aria-pressed="false">Estimating</button>
+          <button type="button" data-filter="coordination" aria-pressed="false">Coordination</button>
+          <button type="button" data-filter="recreation" aria-pressed="false">Recreation</button>
+        </div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find a product" aria-label="Search products"></label>
+      </div>
+      <p id="results" class="results" aria-live="polite"></p>
+      <div class="product-grid">
+        <article class="product" data-category="management">
+          <div class="product-art screen-art steel-art">
+            <div class="art-fallback"><span class="beam-symbol" aria-hidden="true">╋</span><strong>SteelFlow <i>MRP</i></strong></div>
+            <img src="https://github.com/user-attachments/assets/17b30f27-36a4-427c-905f-6e431f71aa81" alt="SteelFlow MRP application screenshot" loading="lazy">
+          </div>
+          <div class="product-body"><div class="meta"><span>SHOP MANAGEMENT</span><span class="status">Self-hosted</span></div><h3>SteelFlow MRP</h3>
+            <p>Bring estimating, production, engineering data and logistics together in one fabrication-shop management system.</p>
+            <div class="tags"><span>Production</span><span>Estimating</span><span>Logistics</span></div>
+            <div class="card-links"><a class="action" href="https://github.com/meistro57/SteelFlow-MRP#readme">Explore &amp; install ↗</a><a href="https://github.com/meistro57/SteelFlow-MRP/issues">Issues ↗</a></div>
+          </div>
+        </article>
+        <article class="product" data-category="management">
+          <div class="product-art screen-art drawing-art">
+            <div class="art-fallback"><span class="drawing-symbol" aria-hidden="true">▤</span><strong>DrawingFlow</strong></div>
+            <img src="https://github.com/user-attachments/assets/63acf839-1b1c-4e96-8c81-5bde0eceea05" alt="DrawingFlow application screenshot" loading="lazy">
+          </div>
+          <div class="product-body"><div class="meta"><span>DRAWING MANAGEMENT</span><span class="status">Self-hosted</span></div><h3>DrawingFlow</h3>
+            <p>Keep steel fabrication drawings moving from request through review, approval and fabrication handoff.</p>
+            <div class="tags"><span>Shop drawings</span><span>Approvals</span><span>Handoff</span></div>
+            <div class="card-links"><a class="action" href="https://github.com/meistro57/DrawingFlow#readme">Explore &amp; install ↗</a><a href="https://github.com/meistro57/DrawingFlow/issues">Issues ↗</a></div>
+          </div>
+        </article>
+        <article class="product" data-category="estimating">
+          <div class="product-art banner-art"><img src="assets/railflow.svg" alt="RailFlow Estimator logo and railing illustration" loading="lazy"></div>
+          <div class="product-body"><div class="meta"><span>DESIGN + ESTIMATE</span><span class="status live">Browser demo</span></div><h3>RailFlow</h3>
+            <p>Design residential railings in 3D, generate material takeoffs, estimate fabrication and field hours, and prepare proposals.</p>
+            <div class="tags"><span>3D railing</span><span>Material takeoff</span><span>Proposals</span></div>
+            <div class="card-links"><a class="action" href="https://meistro57.github.io/RailFlow/">Launch app ↗</a><a href="https://github.com/meistro57/RailFlow">Source ↗</a><a href="https://github.com/meistro57/RailFlow/issues">Issues ↗</a></div>
+          </div>
+        </article>
+        <article class="product" data-category="estimating">
+          <div class="product-art banner-art"><img src="assets/stairflow.svg" alt="StairFlow Estimator logo and stair illustration" loading="lazy"></div>
+          <div class="product-body"><div class="meta"><span>DESIGN + ESTIMATE</span><span class="status live">Browser demo</span></div><h3>StairFlow</h3>
+            <p>Lay out steel stairs from floor to floor, inspect stringers and treads in 3D, and build an estimate with cut lists and labour.</p>
+            <div class="tags"><span>Steel stairs</span><span>Cut lists</span><span>Code screening</span></div>
+            <div class="card-links"><a class="action" href="https://meistro57.github.io/StairFlow/">Launch app ↗</a><a href="https://github.com/meistro57/StairFlow">Source ↗</a><a href="https://github.com/meistro57/StairFlow/issues">Issues ↗</a></div>
+          </div>
+        </article>
+        <article class="product" data-category="estimating">
+          <div class="product-art banner-art"><img src="assets/radiiflow.svg" alt="RadiiFlow Estimator logo and helical stair illustration" loading="lazy"></div>
+          <div class="product-body"><div class="meta"><span>DESIGN + ESTIMATE</span><span class="status live">Browser demo</span></div><h3>RadiiFlow</h3>
+            <p>Lay out a spiral stair with a helical handrail, inspect the geometry, and compare shop fabrication with a purchased kit.</p>
+            <div class="tags"><span>Spiral stairs</span><span>Helical rails</span><span>Cost comparison</span></div>
+            <div class="card-links"><a class="action" href="https://meistro57.github.io/RadiiFlow/">Launch app ↗</a><a href="https://github.com/meistro57/RadiiFlow">Source ↗</a><a href="https://github.com/meistro57/RadiiFlow/issues">Issues ↗</a></div>
+          </div>
+        </article>
+        <article class="product" data-category="coordination">
+          <div class="product-art scan-art"><div class="point-field" aria-hidden="true"></div><img src="assets/scanflow.svg" alt="ScanFlow structural beam and point-cloud logo" loading="lazy"></div>
+          <div class="product-body"><div class="meta"><span>FIELD COORDINATION</span><span class="status live">Browser viewer</span></div><h3>ScanFlow</h3>
+            <p>Bring IFC structural models and point clouds together. Align, inspect, measure and compare proposed steel with existing conditions.</p>
+            <div class="tags"><span>IFC</span><span>Point clouds</span><span>Alignment</span></div>
+            <div class="card-links"><a class="action" href="https://meistro57.github.io/ScanFlow/">Launch viewer ↗</a><a href="https://github.com/meistro57/ScanFlow">Source ↗</a><a href="https://github.com/meistro57/ScanFlow/issues">Issues ↗</a></div>
+          </div>
+        </article>
+        <article class="product track-product" data-category="recreation">
+          <div class="product-art track-art" aria-hidden="true"><div class="track-shape"><div class="track-lanes"></div></div><div class="track-title"><span>TRACK</span><b>FLOW</b><small>DESIGN. BUILD. RACE.</small></div><div class="finish-line"></div></div>
+          <div class="product-body"><div class="meta"><span>RECREATION</span><span class="status live">Browser demo</span></div><h3>TrackFlow</h3>
+            <p>Plan a Carrera slot-car circuit using real track geometry and your inventory. Design, fit and race the result.</p>
+            <div class="tags"><span>Slot cars</span><span>Layout fitting</span><span>Inventory</span></div>
+            <div class="card-links"><a class="action" href="https://meistro57.github.io/trackflow/">Launch app ↗</a><a href="https://github.com/meistro57/trackflow">Source ↗</a><a href="https://github.com/meistro57/trackflow/issues">Issues ↗</a></div>
+          </div>
+        </article>
+      </div>
+      <div id="empty" class="empty" hidden><h3>No matching products</h3><p>Try a different search or category.</p><button class="button secondary" type="button" id="reset">Show all products</button></div>
+    </section>
+
+    <section id="foundation" class="foundation container" aria-labelledby="foundation-heading">
+      <div class="foundation-copy">
+        <p class="eyebrow"><span class="indicator"></span> UNDER THE HOOD</p>
+        <h2 id="foundation-heading">Shared where it matters.<br><em>Independent by design.</em></h2>
+        <p>FlowCore provides common feet-and-inches helpers, forms, dialogs, glyphs and local shop servers for the estimating family. Fix shared code once, then sync it into the apps. Each remains independently runnable.</p>
+        <a class="button secondary" href="https://github.com/meistro57/FlowCore#readme">Explore the foundation ↗</a>
+      </div>
+      <div class="architecture">
+        <div class="core-node"><img src="flowcore-banner.svg" alt="FlowCore shared tools for steel fabrication estimators"></div>
+        <div class="connections" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="children"><a href="https://github.com/meistro57/RailFlow">RailFlow</a><a href="https://github.com/meistro57/StairFlow">StairFlow</a><a href="https://github.com/meistro57/RadiiFlow">RadiiFlow</a></div>
+        <p>Shared estimator utilities and local servers</p>
+        <div class="standalone"><span>Other independent Flow products</span><div><a href="https://github.com/meistro57/SteelFlow-MRP">SteelFlow MRP</a><a href="https://github.com/meistro57/DrawingFlow">DrawingFlow</a><a href="https://github.com/meistro57/ScanFlow">ScanFlow</a><a href="https://github.com/meistro57/trackflow">TrackFlow</a></div></div>
+      </div>
+    </section>
+    <section class="container cta"><div><h2>Built in the shop. Shared with the world.</h2><p>Explore the code, try the tools, and help improve the Flow family.</p></div><a class="button primary" href="https://github.com/meistro57">Visit Mark's GitHub ↗</a></section>
+  </main>
+  <footer class="container footer"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span><b>Flow</b>Core</span></a><p>A product family by Mark Hubrich.</p><div><a href="https://github.com/meistro57/FlowCore/blob/main/CHANGELOG.md">Changelog</a><a href="https://github.com/meistro57/FlowCore/issues">Showcase feedback ↗</a></div></footer>
+</body>
+</html>
