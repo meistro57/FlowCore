@@ -7,6 +7,7 @@ Every change adds a line under **[Unreleased]** (Added / Changed / Fixed). At re
 ## [Unreleased]
 
 ### Added
+- Added version/changelog and Issues links to the showcase header, with a wrapping mobile navigation.
 - Added PlanFlow to the product catalogue with its branded artwork, verified browser app, source and Issues links; listed it as an independent tool.
 - Standalone Flow product-family showcase in `docs/`, with product browsing, browser-demo and repository links, and an animated engineering illustration. The shared library and sync paths are unchanged.
 
